@@ -22,74 +22,81 @@
 <main>
   <p><a href="./">← Navi</a></p>
   <h1>Navi Privacy Policy / Gizlilik Politikası</h1>
-  <p class="meta">Last updated / Son güncelleme: 24 November 2026</p>
-  <p>Navi is a free Windows desktop application. This page explains what data Navi uses, especially when you connect your Google account.</p>
+  <p class="meta">Last updated / Son güncelleme: 30 November 2026</p>
+  <p>Navi is a free Windows desktop application. This page explains what data it uses.</p>
 
   <h2>English</h2>
   <h3>Summary</h3>
   <ul>
-    <li>Navi has <b>no servers</b>. It does not collect, store, sell or share your data.</li>
-    <li>Everything Navi reads from your Google account goes <b>directly between your computer and Google</b>. It is shown on your screen and nowhere else.</li>
-    <li>You can disconnect your Google account at any time.</li>
+    <li>Navi has <b>no servers and no accounts</b>. It does not collect, sell or share your data, and it contains no advertising or analytics.</li>
+    <li>Everything runs on your computer. Settings and anything you save (notes, tray items, clipboard history) are stored locally in your user profile, under <code>%APPDATA%\Navi</code>.</li>
+    <li>Navi does not sign in to Google. Earlier versions offered optional Google Calendar and Gmail features; both have been removed, and any Google sign-in data they stored is deleted when you update.</li>
   </ul>
-  <h3>Data Navi accesses when you sign in with Google</h3>
-  <p>Navi asks for these Google permissions only after you choose "Connect with Google":</p>
+  <h3>Optional features that contact other services</h3>
+  <p>These features connect to the services listed below <b>directly from your computer</b>, only when you turn them on. Navi does not route these requests through any server of its own.</p>
   <table>
-    <tr><th>Permission</th><th>What Navi uses it for</th></tr>
-    <tr><td>Email address (<code>openid</code>, <code>email</code>)</td><td>Showing which account is connected.</td></tr>
-    <tr><td>Gmail, read only (<code>gmail.readonly</code>)</td><td>Showing sender, subject and a short preview of new emails in the notch. Navi never sends, deletes or changes emails.</td></tr>
-    <tr><td>Google Calendar events (<code>calendar.events</code>)</td><td>Showing your upcoming events and adding an event when you type one in the quick-add box.</td></tr>
+    <tr><th>Feature</th><th>Service</th><th>What is sent</th></tr>
+    <tr><td>Weather</td><td>Open-Meteo</td><td>City or approximate coordinates</td></tr>
+    <tr><td>Approximate location (weather, prayer times)</td><td>ipapi.co, ipwho.is, BigDataCloud</td><td>Your IP address, as with any web request</td></tr>
+    <tr><td>Prayer times</td><td>Aladhan</td><td>City / coordinates and date</td></tr>
+    <tr><td>Lyrics</td><td>LRCLIB</td><td>Song title, artist and duration</td></tr>
+    <tr><td>Cover art lookup</td><td>Apple iTunes Search</td><td>Song title and artist</td></tr>
+    <tr><td>Spotify "like"</td><td>Spotify</td><td>A sign-in you approve with Spotify; the like request</td></tr>
+    <tr><td>Live scores</td><td>ESPN public scoreboards</td><td>The league you chose</td></tr>
+    <tr><td>Update checks</td><td>GitHub (navi-releases)</td><td>A request for the latest release file</td></tr>
   </table>
-  <h3>How the data is handled</h3>
+  <h3>Features that touch your data</h3>
+  <p>Each of these is switched on by you and can be switched off at any time:</p>
   <ul>
-    <li>Emails and events are fetched on your computer, shown in the app, and kept only in the memory of the running app.</li>
-    <li>The Google sign-in token (refresh token) is stored <b>only on your computer</b>, in encrypted form using Windows data protection.</li>
-    <li>Navi does not transfer Google user data to the developer or to any third party, and does not use it for advertising or to train AI models.</li>
-    <li>Navi's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    <li><b>Claude Code integration</b> adds hooks to <code>~/.claude/settings.json</code> (after saving a backup, <code>settings.json.navi-backup</code>). The hooks send events only to Navi on your own computer (<code>127.0.0.1</code>). Turning the integration off removes only Navi's entries.</li>
+    <li><b>Codex</b> activity is read from session files in <code>~/.codex/sessions</code> on your computer.</li>
+    <li><b>Clipboard history</b> keeps recent clipboard items on your computer.</li>
+    <li><b>Windows notifications</b> are read through the Windows notification permission. They are shown on the notch and kept only in memory (the last 30), not saved to disk or sent anywhere.</li>
+    <li><b>Quick Share</b> requests are detected from the Quick Share app on your computer so you can accept or decline them. Navi does not read or send the files.</li>
+    <li><b>Media information</b> comes from the Windows media controls on your computer.</li>
+    <li><b>Start with Windows</b> adds a startup entry for your user.</li>
   </ul>
-  <h3>Other features</h3>
-  <p>Optional features (weather, prayer times, lyrics, Spotify, sports scores, update checks) contact their own public services directly from your computer, only when you turn them on. Navi does not send these requests through its own servers.</p>
-  <h3>Disconnecting and deleting data</h3>
-  <ul>
-    <li>In Navi: Settings → Google → Disconnect. This deletes the stored token from your computer.</li>
-    <li>You can also revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-    <li>Uninstalling Navi removes its local data.</li>
-  </ul>
+  <h3>Deleting data</h3>
+  <p>Uninstalling Navi removes its program files and local data. You can also delete <code>%APPDATA%\Navi</code> yourself.</p>
   <h3>Contact</h3>
-  <p>Questions: open an issue at <a href="https://github.com/furkankisisel/navi-releases/issues">github.com/furkankisisel/navi-releases/issues</a>.</p>
+  <p>Questions: open an issue at <a href="https://github.com/furkankisisel/navi/issues">github.com/furkankisisel/navi/issues</a>.</p>
 
   <h2>Türkçe</h2>
+  <p>Navi ücretsiz bir Windows masaüstü uygulamasıdır. Bu sayfa hangi verileri kullandığını açıklar.</p>
   <h3>Özet</h3>
   <ul>
-    <li>Navi'nin <b>sunucusu yoktur</b>. Verilerini toplamaz, saklamaz, satmaz ve paylaşmaz.</li>
-    <li>Google hesabından okunan her şey <b>doğrudan bilgisayarın ile Google arasında</b> gider. Yalnızca ekranında gösterilir.</li>
-    <li>Google bağlantısını istediğin an kesebilirsin.</li>
+    <li>Navi'nin <b>sunucusu ve hesap sistemi yoktur</b>. Verini toplamaz, satmaz, paylaşmaz; reklam ya da analiz içermez.</li>
+    <li>Her şey bilgisayarında çalışır. Ayarlar ve kaydettiklerin (not, cep, pano geçmişi) kullanıcı profilinde, <code>%APPDATA%\Navi</code> altında yerel olarak tutulur.</li>
+    <li>Navi artık Google'a giriş yapmaz. Eski sürümlerdeki isteğe bağlı Google Takvim ve Gmail özellikleri kaldırıldı; sakladıkları Google giriş verileri güncelleyince silinir.</li>
   </ul>
-  <h3>Google ile bağlanınca eriştiği veriler</h3>
-  <p>Navi bu izinleri yalnızca sen "Google ile bağlan"ı seçtikten sonra ister:</p>
+  <h3>Başka servislerle konuşan isteğe bağlı özellikler</h3>
+  <p>Aşağıdaki özellikler <b>doğrudan bilgisayarından</b> ilgili servise bağlanır ve yalnızca sen açınca çalışır. Navi bu istekleri kendi sunucusundan geçirmez.</p>
   <table>
-    <tr><th>İzin</th><th>Navi ne için kullanır</th></tr>
-    <tr><td>E-posta adresi (<code>openid</code>, <code>email</code>)</td><td>Hangi hesabın bağlı olduğunu göstermek.</td></tr>
-    <tr><td>Gmail, salt okunur (<code>gmail.readonly</code>)</td><td>Yeni e-postaların göndereni, konusu ve kısa önizlemesini çentikte göstermek. Navi e-posta göndermez, silmez, değiştirmez.</td></tr>
-    <tr><td>Google Takvim etkinlikleri (<code>calendar.events</code>)</td><td>Yaklaşan etkinliklerini göstermek ve hızlı ekleme kutusuna yazdığında etkinlik eklemek.</td></tr>
+    <tr><th>Özellik</th><th>Servis</th><th>Gönderilen</th></tr>
+    <tr><td>Hava durumu</td><td>Open-Meteo</td><td>Şehir ya da yaklaşık koordinat</td></tr>
+    <tr><td>Yaklaşık konum (hava, namaz vakitleri)</td><td>ipapi.co, ipwho.is, BigDataCloud</td><td>Her web isteğinde olduğu gibi IP adresin</td></tr>
+    <tr><td>Namaz vakitleri</td><td>Aladhan</td><td>Şehir / koordinat ve tarih</td></tr>
+    <tr><td>Şarkı sözleri</td><td>LRCLIB</td><td>Şarkı adı, sanatçı ve süre</td></tr>
+    <tr><td>Kapak arama</td><td>Apple iTunes Search</td><td>Şarkı adı ve sanatçı</td></tr>
+    <tr><td>Spotify beğen</td><td>Spotify</td><td>Spotify'da onayladığın giriş; beğeni isteği</td></tr>
+    <tr><td>Canlı skorlar</td><td>ESPN herkese açık skor tabloları</td><td>Seçtiğin lig</td></tr>
+    <tr><td>Güncelleme denetimi</td><td>GitHub (navi-releases)</td><td>Son sürüm dosyası isteği</td></tr>
   </table>
-  <h3>Veriler nasıl işlenir</h3>
+  <h3>Verine dokunan özellikler</h3>
+  <p>Hepsini sen açarsın, istediğin an kapatabilirsin:</p>
   <ul>
-    <li>E-postalar ve etkinlikler senin bilgisayarında alınır, uygulamada gösterilir ve yalnızca çalışan uygulamanın belleğinde tutulur.</li>
-    <li>Google oturum anahtarı (yenileme belirteci) <b>yalnızca senin bilgisayarında</b>, Windows veri koruması ile şifrelenmiş olarak saklanır.</li>
-    <li>Navi, Google kullanıcı verilerini geliştiriciye veya üçüncü taraflara aktarmaz; reklam için ya da yapay zekâ modelleri eğitmek için kullanmaz.</li>
-    <li>Navi'nin Google API'lerinden aldığı bilgileri kullanımı ve aktarımı, Sınırlı Kullanım gereklilikleri dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uygundur.</li>
+    <li><b>Claude Code bağlantısı</b> <code>~/.claude/settings.json</code> dosyasına kanca ekler (önce <code>settings.json.navi-backup</code> yedeği alınır). Kancalar olayları yalnızca kendi bilgisayarındaki Navi'ye (<code>127.0.0.1</code>) iletir. Bağlantıyı kapatmak yalnızca Navi'nin satırlarını siler.</li>
+    <li><b>Codex</b> etkinliği bilgisayarındaki <code>~/.codex/sessions</code> oturum dosyalarından okunur.</li>
+    <li><b>Pano geçmişi</b> son pano öğelerini bilgisayarında tutar.</li>
+    <li><b>Windows bildirimleri</b> Windows'un bildirim izniyle okunur. Çentikte gösterilir ve yalnızca bellekte (son 30) tutulur; diske yazılmaz, hiçbir yere gönderilmez.</li>
+    <li><b>Quick Share</b> istekleri, kabul ya da reddedebilmen için bilgisayarındaki Quick Share uygulamasından algılanır. Navi dosyaları okumaz ya da göndermez.</li>
+    <li><b>Medya bilgisi</b> bilgisayarındaki Windows medya denetiminden gelir.</li>
+    <li><b>Windows ile başlat</b> kullanıcın için bir başlangıç girdisi ekler.</li>
   </ul>
-  <h3>Diğer özellikler</h3>
-  <p>İsteğe bağlı özellikler (hava durumu, namaz vakitleri, şarkı sözleri, Spotify, maç skorları, güncelleme kontrolü) yalnızca sen açınca, kendi herkese açık hizmetleriyle doğrudan bilgisayarından iletişim kurar. Navi bu istekleri kendi sunucularından geçirmez.</p>
-  <h3>Bağlantıyı kesme ve veri silme</h3>
-  <ul>
-    <li>Navi'de: Ayarlar → Google → Bağlantıyı kes. Bu, saklanan anahtarı bilgisayarından siler.</li>
-    <li>Erişimi istediğin zaman <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> adresinden de kaldırabilirsin.</li>
-    <li>Navi'yi kaldırmak yerel verilerini siler.</li>
-  </ul>
+  <h3>Verileri silme</h3>
+  <p>Navi'yi kaldırmak program dosyalarını ve yerel verileri siler. <code>%APPDATA%\Navi</code> klasörünü kendin de silebilirsin.</p>
   <h3>İletişim</h3>
-  <p>Sorular için <a href="https://github.com/furkankisisel/navi-releases/issues">github.com/furkankisisel/navi-releases/issues</a> adresinde konu aç.</p>
+  <p>Sorular için: <a href="https://github.com/furkankisisel/navi/issues">github.com/furkankisisel/navi/issues</a>.</p>
 </main>
 </body>
 </html>
