@@ -24,6 +24,58 @@ Music, AI coding agents, system stats, notifications and quick tools, in one sma
 
 Navi lives at the top of your screen as a small notch with a tiny mascot. Hover it or press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd> and it opens into a compact dashboard. It stays out of your way when you do not need it, and gets out of the way completely during games and full-screen apps.
 
+## It feels alive
+
+Navi is more than a status bar. It reacts to what is happening on your PC, with small animations that are easy to read at a glance.
+
+<div align="center">
+
+<img src="docs/media/ai.gif" alt="Claude Code and Codex working, asking for permission and finishing" width="720">
+
+**Your AI agents, at a glance.** Working, waiting for your permission, done.
+
+<br>
+
+<img src="docs/media/goal.gif" alt="Goal celebration with confetti" width="720">
+
+**Goal!** Follow a match live (optional). When your team scores, the notch bursts into a celebration with the scoreboard and team colours.
+
+<img src="docs/media/goalopp.gif" alt="Opponent goal" width="720">
+
+Opponent scores? A quieter, sadder one.
+
+<br>
+
+<img src="docs/media/music.gif" alt="Music playing with lyrics and a waveform" width="720">
+
+**Music with synced lyrics** and a live waveform.
+
+<br>
+
+<img src="docs/media/alerts.gif" alt="Charging, low battery and memory on fire" width="720">
+
+**Power and memory warnings.** Charging, almost empty, and "memory is on fire" with flames coming out of the eyes.
+
+<br>
+
+<img src="docs/media/forms.gif" alt="Floating pill, attached notch, ball and pull-cord" width="720">
+
+**Four shapes and a pull-cord.** Floating pill, attached notch, round ball, attached ball. Pull the cord to tuck Navi away, pull it again to bring it back.
+
+<br>
+
+<img src="docs/media/eyes.gif" alt="Four eye styles in different colours" width="720">
+
+**Four eye styles, any colour.** Visor, round, pixel and cat.
+
+<br>
+
+<img src="docs/media/extras.gif" alt="Volume, screenshot toast, dizzy and sleepy mascot" width="720">
+
+**Little details.** Volume pops up, screenshot toast, a dizzy Navi when you poke it five times, a sleepy one when nothing happens for a while.
+
+</div>
+
 ## Features
 
 ### Claude Code and Codex, live

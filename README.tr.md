@@ -24,6 +24,58 @@ Müzik, yapay zekâ kodlama ajanları, sistem durumu, bildirimler ve hızlı ara
 
 Navi ekranın üstünde, küçük bir maskotu olan bir çentik olarak durur. Üzerine gelince ya da <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Boşluk</kbd> ile açılır ve küçük bir panele dönüşür. İşin yokken yolundan çekilir; oyunlarda ve tam ekran uygulamalarda tamamen gizlenir.
 
+## Canlı hissettirir
+
+Navi basit bir durum çubuğu değil. Bilgisayarında olanlara küçük animasyonlarla tepki verir; bir bakışta anlaşılır.
+
+<div align="center">
+
+<img src="docs/media/ai.gif" alt="Claude Code ve Codex çalışırken, izin isterken ve bitirirken" width="720">
+
+**Yapay zekâ ajanların, bir bakışta.** Çalışıyor, iznini bekliyor, bitti.
+
+<br>
+
+<img src="docs/media/goal.gif" alt="Konfetili gol kutlaması" width="720">
+
+**Gol!** Bir maçı canlı takip et (isteğe bağlı). Takımın gol atınca çentik skor tabelası ve takım renkleriyle kutlamaya geçer.
+
+<img src="docs/media/goalopp.gif" alt="Rakip golü" width="720">
+
+Rakip mi attı? Daha sessiz, daha mahzun bir hâli var.
+
+<br>
+
+<img src="docs/media/music.gif" alt="Şarkı sözleri ve dalga çizgisiyle müzik" width="720">
+
+**Eşzamanlı şarkı sözleriyle müzik** ve canlı dalga.
+
+<br>
+
+<img src="docs/media/alerts.gif" alt="Şarj, düşük pil ve yanan bellek" width="720">
+
+**Güç ve bellek uyarıları.** Şarjda, pil bitmek üzere ve "bellek yanıyor": gözlerden alev çıkar.
+
+<br>
+
+<img src="docs/media/forms.gif" alt="Yüzen hap, yapışık çentik, top ve ip" width="720">
+
+**Dört biçim ve bir ip.** Yüzen hap, yapışık çentik, yuvarlak top, yapışık top. İpi çek, Navi saklansın; bir daha çek, geri gelsin.
+
+<br>
+
+<img src="docs/media/eyes.gif" alt="Farklı renklerde dört göz biçimi" width="720">
+
+**Dört göz biçimi, her renk.** Siperlik, yuvarlak, piksel ve kedi.
+
+<br>
+
+<img src="docs/media/extras.gif" alt="Ses, ekran görüntüsü bildirimi, sersemlemiş ve uykulu maskot" width="720">
+
+**Küçük ayrıntılar.** Ses çubuğu, ekran görüntüsü bildirimi, beş kez dürtünce sersemleyen, bir süre bir şey olmazsa uyuklayan Navi.
+
+</div>
+
 ## Özellikler
 
 ### Claude Code ve Codex, canlı
