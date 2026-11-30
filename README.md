@@ -52,6 +52,30 @@ Opponent scores? A quieter, sadder one.
 
 <br>
 
+<img src="docs/media/qsdrop.gif" alt="Dragging a file from the desktop onto the Quick Share box in the notch" width="760">
+
+**Send with a drag.** Drag a file from your desktop to the notch. It opens the pocket; drop onto **Quick Share** to hand it to Google Quick Share and pick the phone there, or drop in the pocket to park it for later.
+
+<br>
+
+<img src="docs/media/quickshare.gif" alt="Quick Share request with PIN, accept, and received notification" width="720">
+
+**Quick Share, right from the notch.** A request arrives with its PIN, you accept or decline with one click, and the notch confirms when the files land.
+
+<br>
+
+<img src="docs/media/focuspill.gif" alt="Focus timer in the pill with pause and stop buttons" width="720">
+
+**Focus timer in the pill.** Pause, resume or stop without opening anything, and keep working while it counts down.
+
+<br>
+
+<img src="docs/media/focustab.gif" alt="Focus tab with presets, break mode and stopwatch" width="760">
+
+**Focus, break and stopwatch.** Preset or custom durations, a break timer, and a stopwatch with laps, all in one tab.
+
+<br>
+
 <img src="docs/media/alerts.gif" alt="Charging, low battery and memory on fire" width="720">
 
 **Power and memory warnings.** Charging, almost empty, and "memory is on fire" with flames coming out of the eyes.

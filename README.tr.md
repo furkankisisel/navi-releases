@@ -52,6 +52,30 @@ Rakip mi attı? Daha sessiz, daha mahzun bir hâli var.
 
 <br>
 
+<img src="docs/media/qsdrop.gif" alt="Masaüstünden bir dosyayı çentikteki Quick Share kutusuna sürükleme" width="760">
+
+**Sürükleyerek gönder.** Masaüstünden bir dosyayı çentiğe sürükle. Cep açılır; **Quick Share** kutusuna bırakırsan Google Quick Share'e devredilir, telefonu orada seçersin; cebe bırakırsan sonra kullanmak üzere saklanır.
+
+<br>
+
+<img src="docs/media/quickshare.gif" alt="PIN ile Quick Share isteği, kabul ve alındı bildirimi" width="720">
+
+**Quick Share, doğrudan çentikten.** İstek PIN'iyle gelir, tek tıkla kabul ya da reddedersin; dosyalar gelince çentik haber verir.
+
+<br>
+
+<img src="docs/media/focuspill.gif" alt="Hapta duraklat ve bitir düğmeli odak sayacı" width="720">
+
+**Hapta odak sayacı.** Hiçbir şey açmadan duraklat, devam et ya da bitir; sayaç işlerken çalışmaya devam et.
+
+<br>
+
+<img src="docs/media/focustab.gif" alt="Hazır süreler, mola kipi ve kronometreli odak sekmesi" width="760">
+
+**Odak, mola ve kronometre.** Hazır ya da özel süreler, mola sayacı ve tur kaydeden kronometre; hepsi tek sekmede.
+
+<br>
+
 <img src="docs/media/alerts.gif" alt="Şarj, düşük pil ve yanan bellek" width="720">
 
 **Güç ve bellek uyarıları.** Şarjda, pil bitmek üzere ve "bellek yanıyor": gözlerden alev çıkar.
